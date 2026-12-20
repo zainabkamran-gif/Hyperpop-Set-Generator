@@ -10,7 +10,7 @@ DJs blend one song into the next. A transition sounds smooth when the two songs 
 
 ## Why hyperpop
 
-Hyperpop is a good stress test for a DJ set generator. The 10 tracks in my test library range from about 111 to 160 BPM and jump between many different keys, so it is easy to build a set that clashes. I also love the genre, and I wanted to build something around music I actually listen to.
+I ADORE hyperpop, it breathes and lives in me. Hyperpop is also a good stress test for a DJ set generator. The 10 tracks in my test library range from about 111 to 160 BPM and jump between many different keys, so it is easy to build a set that clashes.
 
 ## How it works
 
